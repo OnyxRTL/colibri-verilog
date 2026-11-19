@@ -10,7 +10,7 @@ This repository is currently focused on porting the `src/memory` modules from th
 
 ## Progress
 
-**colibri.memory:** `[██████░░░░░░░] 6/13`
+**colibri.memory:** `[███████░░░░░░] 7/13`
 
 ## Modules
 
@@ -42,7 +42,7 @@ All 13 modules of the original `src/memory` directory:
 | `true_dpram` | ✅ | ❌ |
 | &nbsp;&nbsp;↳ `true_dpram_xilinx` | ✅ | ❌ |
 | &nbsp;&nbsp;↳ `true_dpram_altera` | ✅ | ❌ |
-| `bicam` | ❌ | ❌ |
+| `bicam` | ✅ | ❌ |
 | `fifo` | ❌ | ❌ |
 | `cc_fifo` | ❌ | ❌ |
 | `cc_ram_fifo` | ❌ | ❌ |
