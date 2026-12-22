@@ -1,0 +1,19 @@
+name: Testbenches
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  simulate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Icarus Verilog
+        run: sudo apt-get update && sudo apt-get install -y iverilog
+      - name: Run all testbenches
+        run: bash sim/run_all.sh
+        
